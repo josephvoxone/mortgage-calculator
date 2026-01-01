@@ -1,2 +1,23 @@
 /* For information on how to create your own theme, please refer to:
 http://ionicframework.com/docs/theming/ */
+
+:root {
+  /* Override Ionic default font */
+  --ion-font-family: 'Figtree', system-ui, sans-serif;
+}
+
+/* Force Figtree on all Ionic components */
+ion-app,
+ion-content,
+ion-page,
+ion-header,
+ion-toolbar,
+ion-title,
+ion-button,
+ion-label,
+ion-input,
+ion-text,
+ion-card,
+ion-item {
+  font-family: 'Figtree', system-ui, sans-serif !important;
+}
