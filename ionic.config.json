@@ -1,0 +1,7 @@
+{
+  "name": "upwork-mortgage",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
