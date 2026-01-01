@@ -282,7 +282,7 @@ const Results: React.FC = () => {
                           width={45}
                         />
                         <Tooltip
-                          formatter={(value: number) => formatCurrency(value)}
+                          formatter={(value) => formatCurrency(value as number)}
                           labelStyle={{ color: '#171717' }}
                         />
                         <Area
@@ -490,7 +490,7 @@ const Results: React.FC = () => {
             <Button
               onClick={() => history.push('/')}
               className="w-full h-14 rounded-xl text-lg"
-              size="md"
+              size="lg"
             >
               Completed
             </Button>
